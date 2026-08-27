@@ -131,8 +131,8 @@ Como trabajo futuro, incorporar modelos no lineales (regresión polinómica, ser
 
 ---
 
-## 👩‍💻 Autoras
+## 👩‍💻 Autora
 
-**Grupo 2** · Licenciatura en Ciencia de Datos
+**Andrea Nuñez** · [LinkedIn](https://www.linkedin.com/in/andreavenunez) · [GitHub](https://github.com/AndreNuez)
 
-*Trabajo Práctico Integrador — Metodología Analítica de Datos*
+*Trabajo Práctico Integrador — Metodología Analítica de Datos - JULIO 2025*
